@@ -1,6 +1,6 @@
 /* Ochuna Suite — Service Worker: offline-first caching */
 
-const CACHE_NAME = 'ochuna-suite-v5';
+const CACHE_NAME = 'ochuna-suite-v6';
 
 const PRECACHE = [
   './',

@@ -1,6 +1,5 @@
 #!/bin/bash
 # Generates all static pages for Ochuna Suite (with PWA support)
-# Company profile: corrected per factual documentation of each product.
 
 mkdir -p assets assets/icons
 
@@ -71,8 +70,8 @@ EOF
     <p>A 30-second round game. KES 10 entry, random winner takes 90% of the pool. New users start with a KES 200 welcome loan, repaid from winnings at KES 10 per win. Only winnings are withdrawable; minimum withdrawal is KES 100.</p>
   </div>
   <div class="card">
-    <h3>🤝 Marketplace — Mashamba na Nyumba</h3>
-    <p>A proximity-based marketplace connecting clients with nearby verified service providers. Contact views and listings cost one token unit (KES 2).</p>
+    <h3>📣 Digital Services — JADASI DIGITAL</h3>
+    <p>A proximity-based digital services marketplace connecting clients with nearby verified service providers. Contact views and listings cost one token unit (KES 2).</p>
   </div>
   <div class="card">
     <h3>🏬 Wholesale — Wholesale Finder</h3>
@@ -97,7 +96,7 @@ EOF
 <div class="news-item">
   <div class="date">Now Live</div>
   <h3>Five applications in production</h3>
-  <p>Harambee Cash, Mashamba na Nyumba, Wholesale Finder, Cashier Finder, and the Bodaboda Badge System are live and accessible from the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
+  <p>Harambee Cash, JADASI DIGITAL, Wholesale Finder, Cashier Finder, and the Bodaboda Badge System are live and accessible from the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
 </div>
 EOF
   gen_footer
@@ -117,9 +116,9 @@ EOF
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Open Harambee Cash →</p>
   </a>
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
-    <h3>🤝 Mashamba na Nyumba</h3>
-    <p>A proximity-based marketplace connecting clients with nearby verified service providers. Each contact view or listing costs one token unit (KES 2).</p>
-    <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Open Mashamba na Nyumba →</p>
+    <h3>📣 JADASI DIGITAL</h3>
+    <p>A proximity-based digital services marketplace connecting clients with nearby verified service providers. Each contact view or listing costs one token unit (KES 2).</p>
+    <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Open JADASI DIGITAL →</p>
   </a>
   <a href="https://wholesaler-nk72.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
     <h3>🏬 Wholesale Finder</h3>
@@ -160,8 +159,14 @@ EOF
 
 <div class="news-item">
   <div class="date">Live</div>
+  <h3>JADASI DIGITAL joins the suite</h3>
+  <p>The proximity-based services marketplace previously known as Mashamba na Nyumba is now <strong>JADASI DIGITAL</strong>. Same token model (KES 2 per contact view or listing), same verified-provider focus — new name and brand identity.</p>
+</div>
+
+<div class="news-item">
+  <div class="date">Live</div>
   <h3>All five applications are live</h3>
-  <p>Harambee Cash, Mashamba na Nyumba, Wholesale Finder, Cashier Finder, and the Bodaboda Badge System are each deployed and reachable from the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
+  <p>Harambee Cash, JADASI DIGITAL, Wholesale Finder, Cashier Finder, and the Bodaboda Badge System are each deployed and reachable from the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
 </div>
 
 <div class="news-item">
@@ -197,7 +202,7 @@ EOF
     <p><strong>In the app's docs:</strong> registration, the KES 200 welcome loan, KES 10 game entry, random winner selection, 10% platform fee, KES 10 per-win loan repayment, minimum KES 100 withdrawal of winnings only.</p>
   </div>
   <div class="card">
-    <h3>🤝 Mashamba na Nyumba</h3>
+    <h3>📣 JADASI DIGITAL</h3>
     <p><strong>Documents:</strong> Terms and Conditions · Privacy Policy · Documentation</p>
     <p><strong>In the app's docs:</strong> user roles (Service Provider / Client / Admin), token system (KES 2 per contact view or listing), distance/category search, admin panel, security features.</p>
   </div>
@@ -223,7 +228,7 @@ EOF
   <p><strong>Company:</strong> Ochuna Software Suite</p>
   <p><strong>Developer:</strong> James Boyid Ochuna — Founder &amp; Lead Developer</p>
   <p><strong>Based in:</strong> Nairobi, Kenya</p>
-  <p><strong>Products:</strong> five — Harambee Cash, Mashamba na Nyumba, Wholesale Finder, Cashier Finder, Bodaboda Badge System</p>
+  <p><strong>Products:</strong> five — Harambee Cash, JADASI DIGITAL, Wholesale Finder, Cashier Finder, Bodaboda Badge System</p>
   <p><strong>Hosting:</strong> Render, one service per app (<code>*.onrender.com</code>)</p>
   <p><strong>Storage:</strong> PostgreSQL for structured data (per each app's <code>render.yaml</code>); AWS S3 for uploaded images (Cashier Finder)</p>
   <p><strong>Stack:</strong> Python / Flask applications</p>
@@ -258,7 +263,7 @@ EOF
 <h2 style="margin:30px 0 16px;">What we make</h2>
 <ul style="color:#c4cbe0; line-height:2;">
   <li><strong>Harambee Cash App</strong> — a 30-second round game with a KES 10 entry and KES 200 welcome loan.</li>
-  <li><strong>Mashamba na Nyumba</strong> — a proximity-based marketplace for services with KES 2 token units.</li>
+  <li><strong>JADASI DIGITAL</strong> — a proximity-based digital services marketplace with KES 2 token units.</li>
   <li><strong>Wholesale Finder</strong> — a B2B marketplace connecting buyers with nearby wholesalers.</li>
   <li><strong>Cashier Finder</strong> — an order platform connecting customers with local cashiers.</li>
   <li><strong>Bodaboda Badge System</strong> — badge management for Busia County Bodaboda SACCO.</li>
@@ -286,7 +291,7 @@ EOF
   gen_footer
 } > about.html
 
-# ---------- contact.html ----------
+# ---------- contact.html (unchanged content, regenerated) ----------
 {
   gen_head "Contact"
   cat << 'EOF'
