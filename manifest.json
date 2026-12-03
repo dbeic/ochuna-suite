@@ -1,7 +1,7 @@
 {
   "name": "Ochuna-Suite",
   "short_name": "Ochuna-Suite",
-  "description": "Enterprise software solutions for Kenya — fintech, agritech, retail and community tools.",
+  "description": "Two resources for Kenya — JADASI DIGITAL services marketplace and Kenyan Authors 2026 (The Forest Never Forgets).",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
