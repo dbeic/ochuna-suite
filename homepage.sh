@@ -1,7 +1,7 @@
 #!/bin/bash
 # Generates all static pages for Ochuna Suite (PWA) — two-resource edition
 # Resources: 1) JADASI DIGITAL  2) Kenyan Authors 2026 (KDP book link)
-# Book cover wired into both Home and Apps cards. No AI disclosure sections.
+# Both covers wired into Home and Apps cards. No AI disclosure sections.
 
 mkdir -p assets assets/icons
 
@@ -69,6 +69,7 @@ HTML
 <h2 style="margin-bottom:20px;">Our Resources</h2>
 <div class="grid">
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/jadasi-cover.jpg" alt="JADASI DIGITAL logo" style="width:100%; border-radius:12px; margin-bottom:12px;">
     <h3>📣 JADASI DIGITAL</h3>
     <p>A proximity-based digital services marketplace connecting clients with nearby verified service providers. Each contact view or listing costs one token unit (KES 2).</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Open JADASI DIGITAL →</p>
@@ -106,6 +107,7 @@ HTML
 
 <div class="grid">
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/jadasi-cover.jpg" alt="JADASI DIGITAL logo" style="width:100%; border-radius:12px; margin-bottom:12px;">
     <h3>📣 JADASI DIGITAL</h3>
     <p>A proximity-based digital services marketplace connecting clients with nearby verified service providers. Each contact view or listing costs one token unit (KES 2).</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Open JADASI DIGITAL →</p>
