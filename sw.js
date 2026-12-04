@@ -12,14 +12,14 @@ const PRECACHE = [
   './contact.html',
   './assets/style.css',
   './assets/main.js',
+  './assets/forest-cover.jpg',
   './manifest.json',
   './favicon.ico',
   './assets/icons/icon-192x192.png',
   './assets/icons/icon-512x512.png',
   './assets/icons/icon-192x192-maskable.png',
   './assets/icons/icon-512x512-maskable.png',
-  './assets/icons/apple-touch-icon.png',
-  './assets/forest-cover.jpg'
+  './assets/icons/apple-touch-icon.png'
 ];
 
 self.addEventListener('install', function (event) {
