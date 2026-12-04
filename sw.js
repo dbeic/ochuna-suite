@@ -1,6 +1,6 @@
 /* Ochuna Suite — Service Worker: offline-first caching (two-resource edition) */
 
-const CACHE_NAME = 'ochuna-suite-v8';
+const CACHE_NAME = 'ochuna-suite-v9';
 
 const PRECACHE = [
   './',
@@ -18,7 +18,8 @@ const PRECACHE = [
   './assets/icons/icon-512x512.png',
   './assets/icons/icon-192x192-maskable.png',
   './assets/icons/icon-512x512-maskable.png',
-  './assets/icons/apple-touch-icon.png'
+  './assets/icons/apple-touch-icon.png',
+  './assets/forest-cover.jpg'
 ];
 
 self.addEventListener('install', function (event) {
