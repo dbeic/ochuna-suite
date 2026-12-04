@@ -1,3 +1,4 @@
+cat > homepage.sh << 'EOF'
 #!/bin/bash
 # Generates all static pages for Ochuna Suite (PWA) — two-resource edition
 # Resources: 1) JADASI DIGITAL  2) Kenyan Authors 2026 (KDP book link)
@@ -75,6 +76,7 @@ HTML
   </a>
 
   <a href="https://www.amazon.com/dp/B0H1YVH8WW" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/forest-cover.jpg" alt="The Forest Never Forgets — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
     <h3>📚 Kenyan Authors 2026</h3>
     <p><strong>THE FOREST NEVER FORGETS</strong> — A Novel by James Boyid Ochuna. A literary thriller of ivory and blood, innocence and complicity, set in a fictional African republic. Available on Amazon KDP &amp; Kindle Unlimited.</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
@@ -111,7 +113,6 @@ HTML
   </a>
 
   <a href="https://www.amazon.com/dp/B0H1YVH8WW" target="_blank" class="card" style="text-decoration:none; color:inherit;">
-    <img src="assets/forest-cover.jpg" alt="The Forest Never Forgets — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
     <h3>📚 Kenyan Authors 2026</h3>
     <p><strong>THE FOREST NEVER FORGETS</strong> — A Novel by James Boyid Ochuna. Literary thriller of ivory and blood, innocence and complicity. Available on Amazon KDP &amp; Kindle Unlimited.</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
@@ -283,3 +284,4 @@ HTML
 } > contact.html
 
 echo "✅ Generated: index.html, apps.html, news.html, docs.html, about.html, contact.html"
+EOF
