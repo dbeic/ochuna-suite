@@ -1,13 +1,14 @@
 #!/bin/bash
 # Generates all static pages for Ochuna Suite (PWA) — two-resource edition
 # Resources: 1) JADASI DIGITAL  2) Kenyan Authors 2026 (KDP book link)
+# AI disclosure sections removed.
 
 mkdir -p assets assets/icons
 
 # ---------- reusable head ----------
 gen_head() {
   local title="$1"
-  cat << EOF
+  cat << HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,11 +35,11 @@ gen_head() {
   </ul>
 </nav>
 <div class="container">
-EOF
+HTML
 }
 
 gen_footer() {
-  cat << 'EOF'
+  cat << 'HTML'
 </div>
 <footer>
   <strong>Ochuna Software Suite</strong> — Nairobi, Kenya<br>
@@ -51,13 +52,13 @@ gen_footer() {
 <script src="assets/main.js"></script>
 </body>
 </html>
-EOF
+HTML
 }
 
 # ---------- index.html ----------
 {
   gen_head "Home"
-  cat << 'EOF'
+  cat << 'HTML'
 <div class="hero">
   <h1>Two Resources. One Suite. 🇰🇪</h1>
   <p>A live digital services marketplace and a new Kenyan novel — both built and published independently from Nairobi.</p>
@@ -89,16 +90,16 @@ EOF
 <div class="news-item">
   <div class="date">Now Live</div>
   <h3>Two resources available</h3>
-  <p>JADASI DIGITAL is live, and <strong>The Forest Never Forget</strong> is available on Amazon KDP. Visit the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
+  <p>JADASI DIGITAL is live, and <strong>The Forest Never Forgets</strong> is available on Amazon KDP. Visit the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
 </div>
-EOF
+HTML
   gen_footer
 } > index.html
 
 # ---------- apps.html ----------
 {
   gen_head "Apps"
-  cat << 'EOF'
+  cat << 'HTML'
 <h1 style="margin-bottom:10px;">Our Resources</h1>
 <p style="color:#a8b2d1; margin-bottom:30px;">Two resources — one live app and one published novel. Click either to open it in a new tab.</p>
 
@@ -141,14 +142,14 @@ EOF
   <p><strong>Location:</strong> Nairobi, Kenya</p>
   <p><strong>Resources:</strong> JADASI DIGITAL (live app) · Kenyan Authors 2026 (published novel)</p>
 </div>
-EOF
+HTML
   gen_footer
 } > apps.html
 
 # ---------- news.html ----------
 {
   gen_head "News"
-  cat << 'EOF'
+  cat << 'HTML'
 <h1 style="margin-bottom:20px;">📰 News &amp; Announcements</h1>
 
 <div class="news-item">
@@ -172,14 +173,14 @@ EOF
 <p style="color:#a8b2d1; margin-top:30px;">
   For press enquiries: <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a>
 </p>
-EOF
+HTML
   gen_footer
 } > news.html
 
 # ---------- docs.html ----------
 {
   gen_head "Docs"
-  cat << 'EOF'
+  cat << 'HTML'
 <h1 style="margin-bottom:10px;">📚 Documentation</h1>
 <p style="color:#a8b2d1; margin-bottom:30px;">Index of documentation for both resources.</p>
 
@@ -191,9 +192,8 @@ EOF
   </div>
   <div class="card">
     <h3>📚 Kenyan Authors 2026 — The Forest Never Forgets</h3>
-    <p><strong>Documents:</strong> Publication metadata, AI content disclosure, author's note</p>
+    <p><strong>Documents:</strong> Publication metadata, author's note</p>
     <p><strong>Book overview:</strong> A literary thriller set in a fictional African republic. 372 pages. Published via Amazon KDP on November 26, 2026. Enrolled in KDP Select (Kindle Unlimited).</p>
-    <p><strong>AI disclosure:</strong> Some text sections generated with DeepSeek and extensively edited by the author. Cover image generated with ChatGPT/Midjourney and extensively edited. No translations.</p>
   </div>
 </div>
 
@@ -206,14 +206,14 @@ EOF
   <p><strong>Hosting:</strong> Render for the live app; Amazon KDP for the novel</p>
   <p><strong>Contact:</strong> <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a> · <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a></p>
 </div>
-EOF
+HTML
   gen_footer
 } > docs.html
 
 # ---------- about.html ----------
 {
   gen_head "About"
-  cat << 'EOF'
+  cat << 'HTML'
 <h1 style="margin-bottom:20px;">About Ochuna Suite</h1>
 <p style="color:#c4cbe0; margin-bottom:20px;">
   Ochuna Software Suite is an independent initiative based in Kenya, focused on practical digital tools and honest Kenyan storytelling.
@@ -247,14 +247,14 @@ EOF
 <p style="color:#c4cbe0;">
   To deliver affordable, reliable, and locally-relevant software — and honest Kenyan stories — that solve real problems and reflect real lives.
 </p>
-EOF
+HTML
   gen_footer
 } > about.html
 
 # ---------- contact.html ----------
 {
   gen_head "Contact"
-  cat << 'EOF'
+  cat << 'HTML'
 <h1 style="text-align:center; margin-bottom:10px;">📬 Get in Touch</h1>
 <p style="text-align:center; color:#a8b2d1; margin-bottom:30px;">
   We'd love to hear from you.
@@ -277,7 +277,7 @@ EOF
   📞 <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a><br><br>
   Ochuna Software Suite · Nairobi, Kenya
 </div>
-EOF
+HTML
   gen_footer
 } > contact.html
 
