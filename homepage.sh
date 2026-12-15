@@ -1,11 +1,12 @@
 #!/bin/bash
-# Generates all static pages for Ochuna Suite (PWA) — two-resource edition
-# Resources: 1) JADASI DIGITAL  2) Kenyan Authors 2026 (KDP book link)
-# Both covers wired into Home and Apps cards. No AI disclosure sections.
+# Generates all static pages for Ochuna Suite (PWA) — three-resource edition
+# Resources:
+#   1) JADASI DIGITAL (live marketplace)
+#   2) The Forest Never Forgets (Amazon KDP novel)
+#   3) The Man Who Wanted to Be Second (Amazon KDP novel)
 
 mkdir -p assets assets/icons
 
-# ---------- reusable head ----------
 gen_head() {
   local title="$1"
   cat << HTML
@@ -15,7 +16,7 @@ gen_head() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#64ffda">
-<meta name="description" content="Ochuna Software Suite — JADASI DIGITAL services marketplace and Kenyan Authors 2026 (The Forest Never Forgets by James Boyid Ochuna).">
+<meta name="description" content="Ochuna Software Suite — JADASI DIGITAL marketplace and Kenyan Authors 2026 (The Forest Never Forgets and The Man Who Wanted to Be Second by James Boyid Ochuna).">
 <title>${title} — Ochuna Suite</title>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" type="image/png" href="favicon.ico">
@@ -60,8 +61,8 @@ HTML
   gen_head "Home"
   cat << 'HTML'
 <div class="hero">
-  <h1>Two Resources. One Suite. 🇰🇪</h1>
-  <p>A live digital services marketplace and a new Kenyan novel — both built and published independently from Nairobi.</p>
+  <h1>Three Resources. One Suite. 🇰🇪</h1>
+  <p>A live digital services marketplace and two new Kenyan novels — all built and published independently from Nairobi.</p>
   <a href="apps.html" class="btn">Explore Resources</a>
   <a href="contact.html" class="btn btn-outline" style="margin-left:10px;">Get in Touch</a>
 </div>
@@ -81,18 +82,30 @@ HTML
     <p><strong>THE FOREST NEVER FORGETS</strong> — A Novel by James Boyid Ochuna. A literary thriller of ivory and blood, innocence and complicity, set in a fictional African republic. Available on Amazon KDP &amp; Kindle Unlimited.</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
   </a>
+
+  <a href="https://www.amazon.com/dp/B0HVZTCN1C" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/second-cover.jpg" alt="The Man Who Wanted to Be Second — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
+    <h3>📘 THE MAN WHO WANTED TO BE SECOND</h3>
+    <p><strong>THE MAN WHO WANTED TO BE SECOND: The Extraordinary Transformation of Karis Ward</strong> — A Novel by James Boyid Ochuna. A work of fiction inspired by the social realities, political dynamics, and economic challenges of contemporary African communities. Available on Amazon KDP &amp; Kindle Unlimited.</p>
+    <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
+  </a>
 </div>
 
 <h2 style="margin-bottom:20px;">About the suite</h2>
 <p style="color:#c4cbe0; margin-bottom:30px;">
-  Ochuna Software Suite now offers two resources: the live JADASI DIGITAL marketplace and the independently published novel <em>The Forest Never Forgets</em> (Kenyan Authors 2026). Built and maintained in Nairobi, Kenya.
+  Ochuna Software Suite now offers three resources: the live JADASI DIGITAL marketplace and the independently published novels <em>The Forest Never Forgets</em> and <em>The Man Who Wanted to Be Second</em> (Kenyan Authors 2026). Built and maintained in Nairobi, Kenya.
 </p>
 
 <h2 style="margin-bottom:20px;">Latest Updates</h2>
 <div class="news-item">
   <div class="date">Now Live</div>
-  <h3>Two resources available</h3>
-  <p>JADASI DIGITAL is live, and <strong>The Forest Never Forgets</strong> is available on Amazon KDP. Visit the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
+  <h3>New novel added — The Man Who Wanted to Be Second</h3>
+  <p><strong>THE MAN WHO WANTED TO BE SECOND: The Extraordinary Transformation of Karis Ward</strong> by James Boyid Ochuna is now available on <a href="https://www.amazon.com/dp/B0HVZTCN1C" target="_blank" style="color:#64ffda;">Amazon KDP</a>.</p>
+</div>
+<div class="news-item">
+  <div class="date">Now Live</div>
+  <h3>Three resources available</h3>
+  <p>JADASI DIGITAL is live, and both <strong>The Forest Never Forgets</strong> and <strong>The Man Who Wanted to Be Second</strong> are available on Amazon KDP. Visit the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
 </div>
 HTML
   gen_footer
@@ -103,7 +116,7 @@ HTML
   gen_head "Apps"
   cat << 'HTML'
 <h1 style="margin-bottom:10px;">Our Resources</h1>
-<p style="color:#a8b2d1; margin-bottom:30px;">Two resources — one live app and one published novel. Click either to open it in a new tab.</p>
+<p style="color:#a8b2d1; margin-bottom:30px;">Three resources — one live app and two published novels. Click any card to open it in a new tab.</p>
 
 <div class="grid">
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
@@ -117,6 +130,13 @@ HTML
     <img src="assets/forest-cover.jpg" alt="The Forest Never Forgets — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
     <h3>📚 Kenyan Authors 2026</h3>
     <p><strong>THE FOREST NEVER FORGETS</strong> — A Novel by James Boyid Ochuna. Literary thriller of ivory and blood, innocence and complicity. Available on Amazon KDP &amp; Kindle Unlimited.</p>
+    <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
+  </a>
+
+  <a href="https://www.amazon.com/dp/B0HVZTCN1C" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/second-cover.jpg" alt="The Man Who Wanted to Be Second — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
+    <h3>📘 THE MAN WHO WANTED TO BE SECOND</h3>
+    <p><strong>THE MAN WHO WANTED TO BE SECOND: The Extraordinary Transformation of Karis Ward</strong> — A Novel by James Boyid Ochuna. A work of fiction inspired by the social realities, political dynamics, and economic challenges of contemporary African communities. Available on Amazon KDP &amp; Kindle Unlimited.</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
   </a>
 </div>
@@ -138,13 +158,25 @@ HTML
   <p><strong>KDP Select:</strong> Enrolled (Exclusive to Amazon, available in Kindle Unlimited)</p>
 </div>
 
+<div class="card" style="margin-top:20px;">
+  <p><strong>Title:</strong> THE MAN WHO WANTED TO BE SECOND</p>
+  <p><strong>Subtitle:</strong> The Extraordinary Transformation of Karis Ward</p>
+  <p><strong>Author:</strong> James Boyid Ochuna</p>
+  <p><strong>Publisher:</strong> Independently Published via Amazon KDP</p>
+  <p><strong>Language:</strong> English</p>
+  <p><strong>ASIN (Kindle eBook):</strong> B0HVZTCN1C</p>
+  <p><strong>Amazon Link:</strong> <a href="https://www.amazon.com/dp/B0HVZTCN1C" style="color:#64ffda;" target="_blank">https://www.amazon.com/dp/B0HVZTCN1C</a></p>
+  <p><strong>Free Sample:</strong> <a href="https://read.amazon.com/sample/B0HVZTCN1C?clientId=share" style="color:#64ffda;" target="_blank">Read a sample on Amazon Kindle</a></p>
+  <p><strong>KDP Select:</strong> Enrolled (Exclusive to Amazon, available in Kindle Unlimited)</p>
+</div>
+
 <h2 style="margin-top:40px; margin-bottom:20px;">Company facts</h2>
 <div class="card">
   <p><strong>Developer:</strong> James Boyid Ochuna — Founder &amp; Lead Developer</p>
   <p><strong>Phone / WhatsApp:</strong> <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a></p>
   <p><strong>Email:</strong> <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a></p>
   <p><strong>Location:</strong> Nairobi, Kenya</p>
-  <p><strong>Resources:</strong> JADASI DIGITAL (live app) · Kenyan Authors 2026 (published novel)</p>
+  <p><strong>Resources:</strong> JADASI DIGITAL (live app) · Kenyan Authors 2026 (two published novels)</p>
 </div>
 HTML
   gen_footer
@@ -155,6 +187,12 @@ HTML
   gen_head "News"
   cat << 'HTML'
 <h1 style="margin-bottom:20px;">📰 News &amp; Announcements</h1>
+
+<div class="news-item">
+  <div class="date">Now Live</div>
+  <h3>The Man Who Wanted to Be Second — now on Amazon KDP</h3>
+  <p><strong>THE MAN WHO WANTED TO BE SECOND: The Extraordinary Transformation of Karis Ward</strong> by James Boyid Ochuna is now available on <a href="https://www.amazon.com/dp/B0HVZTCN1C" target="_blank" style="color:#64ffda;">Amazon KDP</a>. A work of fiction inspired by the social realities, political dynamics, and economic challenges of contemporary African communities. <a href="https://read.amazon.com/sample/B0HVZTCN1C?clientId=share" target="_blank" style="color:#64ffda;">Read a free sample →</a></p>
+</div>
 
 <div class="news-item">
   <div class="date">Now Live</div>
@@ -170,8 +208,8 @@ HTML
 
 <div class="news-item">
   <div class="date">Update</div>
-  <h3>Suite refined to two resources</h3>
-  <p>The Ochuna Suite now focuses on two resources: JADASI DIGITAL and Kenyan Authors 2026. Previous applications have been retired from this homepage.</p>
+  <h3>Suite updated to three resources</h3>
+  <p>The Ochuna Suite now features three resources: JADASI DIGITAL, <em>The Forest Never Forgets</em>, and <em>The Man Who Wanted to Be Second</em>.</p>
 </div>
 
 <p style="color:#a8b2d1; margin-top:30px;">
@@ -186,7 +224,7 @@ HTML
   gen_head "Docs"
   cat << 'HTML'
 <h1 style="margin-bottom:10px;">📚 Documentation</h1>
-<p style="color:#a8b2d1; margin-bottom:30px;">Index of documentation for both resources.</p>
+<p style="color:#a8b2d1; margin-bottom:30px;">Index of documentation for all resources.</p>
 
 <div class="grid">
   <div class="card">
@@ -199,6 +237,11 @@ HTML
     <p><strong>Documents:</strong> Publication metadata, author's note</p>
     <p><strong>Book overview:</strong> A literary thriller set in a fictional African republic. 372 pages. Published via Amazon KDP on November 26, 2026. Enrolled in KDP Select (Kindle Unlimited).</p>
   </div>
+  <div class="card">
+    <h3>📘 Kenyan Authors 2026 — The Man Who Wanted to Be Second</h3>
+    <p><strong>Documents:</strong> Publication metadata, author's note</p>
+    <p><strong>Book overview:</strong> The Extraordinary Transformation of Karis Ward. A work of fiction inspired by the social realities, political dynamics, and economic challenges of contemporary African communities. ASIN: B0HVZTCN1C. Enrolled in KDP Select (Kindle Unlimited).</p>
+  </div>
 </div>
 
 <h2 style="margin-top:40px; margin-bottom:20px;">Company facts</h2>
@@ -206,8 +249,8 @@ HTML
   <p><strong>Company:</strong> Ochuna Software Suite</p>
   <p><strong>Developer:</strong> James Boyid Ochuna — Founder &amp; Lead Developer</p>
   <p><strong>Based in:</strong> Nairobi, Kenya</p>
-  <p><strong>Resources:</strong> JADASI DIGITAL · Kenyan Authors 2026</p>
-  <p><strong>Hosting:</strong> Render for the live app; Amazon KDP for the novel</p>
+  <p><strong>Resources:</strong> JADASI DIGITAL · Kenyan Authors 2026 (2 novels)</p>
+  <p><strong>Hosting:</strong> Render for the live app; Amazon KDP for the novels</p>
   <p><strong>Contact:</strong> <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a> · <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a></p>
 </div>
 HTML
@@ -237,6 +280,7 @@ HTML
 <ul style="color:#c4cbe0; line-height:2;">
   <li><strong>JADASI DIGITAL</strong> — a proximity-based digital services marketplace with KES 2 token units.</li>
   <li><strong>Kenyan Authors 2026 — The Forest Never Forgets</strong> — a novel of ivory and blood, innocence and complicity, published via Amazon KDP.</li>
+  <li><strong>Kenyan Authors 2026 — The Man Who Wanted to Be Second</strong> — The Extraordinary Transformation of Karis Ward, a novel inspired by contemporary African social, political, and economic realities, published via Amazon KDP.</li>
 </ul>
 
 <h2 style="margin:30px 0 16px;">How we operate</h2>

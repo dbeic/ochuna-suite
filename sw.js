@@ -1,6 +1,6 @@
-/* Ochuna Suite — Service Worker: offline-first caching (two-resource edition) */
+/* Ochuna Suite — Service Worker: offline-first caching */
 
-const CACHE_NAME = 'ochuna-suite-v10';
+const CACHE_NAME = 'ochuna-suite-v11';
 
 const PRECACHE = [
   './',
@@ -14,6 +14,7 @@ const PRECACHE = [
   './assets/main.js',
   './assets/jadasi-cover.jpg',
   './assets/forest-cover.jpg',
+  './assets/second-cover.jpg',
   './manifest.json',
   './favicon.ico',
   './assets/icons/icon-192x192.png',
