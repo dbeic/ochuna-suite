@@ -111,7 +111,7 @@ HTML
 </div>
 <div class="news-item">
   <div class="date">Now Live</div>
-  <h3>Three resources available</h3>
+  <h3>Four resources available</h3>
   <p>JADASI DIGITAL is live, and both <strong>The Forest Never Forgets</strong> and <strong>The Man Who Wanted to Be Second</strong> are available on Amazon KDP. Visit the <a href="apps.html" style="color:#64ffda;">Apps</a> page.</p>
 </div>
 HTML
@@ -123,7 +123,7 @@ HTML
   gen_head "Apps"
   cat << 'HTML'
 <h1 style="margin-bottom:10px;">Our Resources</h1>
-<p style="color:#a8b2d1; margin-bottom:30px;">Three resources — one live app and three published novels. Click any card to open it in a new tab.</p>
+<p style="color:#a8b2d1; margin-bottom:30px;">Four resources — one live app and three published novels. Click any card to open it in a new tab.</p>
 
 <div class="grid">
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
@@ -215,8 +215,8 @@ HTML
 
 <div class="news-item">
   <div class="date">Update</div>
-  <h3>Suite updated to three resources</h3>
-  <p>The Ochuna Suite now features three resources: JADASI DIGITAL, <em>The Forest Never Forgets</em>, and <em>The Man Who Wanted to Be Second</em>.</p>
+  <h3>Suite updated to four resources</h3>
+  <p>The Ochuna Suite now features four resources: JADASI DIGITAL, <em>The Forest Never Forgets</em>, <em>The Man Who Wanted to Be Second</em>, and <em>The Ochuna Protocol</em>.</p>
 </div>
 
 <p style="color:#a8b2d1; margin-top:30px;">
