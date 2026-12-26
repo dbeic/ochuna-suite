@@ -1,12 +1,17 @@
 /* Ochuna Suite — Service Worker: offline-first caching */
 
-const CACHE_NAME = 'ochuna-suite-v13';
+const CACHE_NAME = 'ochuna-suite-v14';
 
 const PRECACHE = [
   './',
   './index.html',
   './apps.html',
   './news.html',
+  './robots.txt',
+  './sitemap.xml',
+  './privacy.html',
+  './services.html',
+  './books.html',
   './docs.html',
   './about.html',
   './contact.html',
