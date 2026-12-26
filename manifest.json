@@ -1,7 +1,7 @@
 {
   "name": "Ochuna-Suite",
   "short_name": "Ochuna-Suite",
-  "description": "Two resources for Kenya — JADASI DIGITAL services marketplace and Kenyan Authors 2026 (The Forest Never Forgets).",
+  "description": "Four resources for Kenya — JADASI DIGITAL services marketplace and Kenyan Authors 2026 (The Forest Never Forgets, The Man Who Wanted to Be Second, and The Ochuna Protocol).",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

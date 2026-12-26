@@ -1,5 +1,5 @@
 #!/bin/bash
-# Generates all static pages for Ochuna Suite (PWA) — three-resource edition
+# Generates all static pages for Ochuna Suite (PWA) — four-resource edition
 # Resources:
 #   1) JADASI DIGITAL (live marketplace)
 #   2) The Forest Never Forgets (Amazon KDP novel)
@@ -61,8 +61,8 @@ HTML
   gen_head "Home"
   cat << 'HTML'
 <div class="hero">
-  <h1>Three Resources. One Suite. 🇰🇪</h1>
-  <p>A live digital services marketplace and two new Kenyan novels — all built and published independently from Nairobi.</p>
+  <h1>Four Resources. One Suite. 🇰🇪</h1>
+  <p>A live digital services marketplace and three new Kenyan novels — all built and published independently from Nairobi.</p>
   <a href="apps.html" class="btn">Explore Resources</a>
   <a href="contact.html" class="btn btn-outline" style="margin-left:10px;">Get in Touch</a>
 </div>
@@ -89,11 +89,18 @@ HTML
     <p><strong>THE MAN WHO WANTED TO BE SECOND: The Extraordinary Transformation of Karis Ward</strong> — A Novel by James Boyid Ochuna. A work of fiction inspired by the social realities, political dynamics, and economic challenges of contemporary African communities. Available on Amazon KDP &amp; Kindle Unlimited.</p>
     <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
   </a>
+  <a href="https://a.co/d/0cYVxUYT" target="_blank" class="card" style="text-decoration:none; color:inherit;">
+    <img src="assets/third-cover.jpg" alt="THE OCHUNA PROTOCOL — cover" style="width:100%; border-radius:12px; margin-bottom:12px;">
+    <h3>📖 THE OCHUNA PROTOCOL</h3>
+    <p><strong>THE OCHUNA PROTOCOL</strong> — A Novel by James Boyid Ochuna. Available on Amazon KDP &amp; Kindle Unlimited.</p>
+    <p style="color:#64ffda; margin-top:10px; font-size:0.85rem;">Shop on Amazon KDP →</p>
+  </a>
+
 </div>
 
 <h2 style="margin-bottom:20px;">About the suite</h2>
 <p style="color:#c4cbe0; margin-bottom:30px;">
-  Ochuna Software Suite now offers three resources: the live JADASI DIGITAL marketplace and the independently published novels <em>The Forest Never Forgets</em> and <em>The Man Who Wanted to Be Second</em> (Kenyan Authors 2026). Built and maintained in Nairobi, Kenya.
+  Ochuna Software Suite now offers four resources: the live JADASI DIGITAL marketplace and the independently published novels <em>The Forest Never Forgets</em> and <em>The Man Who Wanted to Be Second</em> (Kenyan Authors 2026). Built and maintained in Nairobi, Kenya.
 </p>
 
 <h2 style="margin-bottom:20px;">Latest Updates</h2>
@@ -116,7 +123,7 @@ HTML
   gen_head "Apps"
   cat << 'HTML'
 <h1 style="margin-bottom:10px;">Our Resources</h1>
-<p style="color:#a8b2d1; margin-bottom:30px;">Three resources — one live app and two published novels. Click any card to open it in a new tab.</p>
+<p style="color:#a8b2d1; margin-bottom:30px;">Three resources — one live app and three published novels. Click any card to open it in a new tab.</p>
 
 <div class="grid">
   <a href="https://mashamba-wzka.onrender.com" target="_blank" class="card" style="text-decoration:none; color:inherit;">
@@ -176,7 +183,7 @@ HTML
   <p><strong>Phone / WhatsApp:</strong> <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a></p>
   <p><strong>Email:</strong> <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a></p>
   <p><strong>Location:</strong> Nairobi, Kenya</p>
-  <p><strong>Resources:</strong> JADASI DIGITAL (live app) · Kenyan Authors 2026 (two published novels)</p>
+  <p><strong>Resources:</strong> JADASI DIGITAL (live app) · Kenyan Authors 2026 (three published novels)</p>
 </div>
 HTML
   gen_footer
@@ -249,7 +256,7 @@ HTML
   <p><strong>Company:</strong> Ochuna Software Suite</p>
   <p><strong>Developer:</strong> James Boyid Ochuna — Founder &amp; Lead Developer</p>
   <p><strong>Based in:</strong> Nairobi, Kenya</p>
-  <p><strong>Resources:</strong> JADASI DIGITAL · Kenyan Authors 2026 (2 novels)</p>
+  <p><strong>Resources:</strong> JADASI DIGITAL · Kenyan Authors 2026 (3 novels)</p>
   <p><strong>Hosting:</strong> Render for the live app; Amazon KDP for the novels</p>
   <p><strong>Contact:</strong> <a href="mailto:jamesochuna37@gmail.com" style="color:#64ffda;">jamesochuna37@gmail.com</a> · <a href="tel:+254701207062" style="color:#64ffda;">+254 701 207 062</a></p>
 </div>
